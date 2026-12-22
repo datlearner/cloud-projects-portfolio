@@ -48,7 +48,7 @@ The proposed architecture uses managed AWS services and an event-driven serverle
 
 ### Architecture Diagram
 
-![SmartRoad AI AWS Architecture](architecture/aws-architecture.png)
+![SmartRoad AI AWS Architecture](architecture/aws-architecture.webp)
 
 ### Architecture Components
 
